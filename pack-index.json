@@ -1,0 +1,16 @@
+{
+  "schema": "aeassist4-pack-index-v1",
+  "schemaVersion": 1,
+  "sourceId": "y3.fru.mch",
+  "displayName": "娅娅鱼 · 绝伊甸机工 D3",
+  "packs": [
+    {
+      "packId": "y3.fru.mch",
+      "version": "0.9.20",
+      "archiveUrl": "https://raw.githubusercontent.com/IlkyI/Yayayu/main/Y3-FRU-Timeline-0.9.20.zip",
+      "archiveSha256": "ad5da88033bd1ed895b4b6156d6f3a1e9a0ad65fc6207fe1604a7516e840fb60",
+      "packManifestSha256": "0d85ffcdd28779f08cd7aba93a048fafcd5a2f0ddc0e2e3a9e2fd0dc576466af",
+      "minHostVersion": "1.8.5"
+    }
+  ]
+}
