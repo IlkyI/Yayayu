@@ -6,10 +6,10 @@
   "packs": [
     {
       "packId": "y3.fru.mch",
-      "version": "0.9.20",
-      "archiveUrl": "https://raw.githubusercontent.com/IlkyI/Yayayu/main/Y3-FRU-Timeline-0.9.20.zip",
-      "archiveSha256": "ad5da88033bd1ed895b4b6156d6f3a1e9a0ad65fc6207fe1604a7516e840fb60",
-      "packManifestSha256": "0d85ffcdd28779f08cd7aba93a048fafcd5a2f0ddc0e2e3a9e2fd0dc576466af",
+      "version": "0.9.20.5",
+      "archiveUrl": "https://raw.githubusercontent.com/IlkyI/Yayayu/main/Y3-FRU-Timeline-0.9.20.5.zip",
+      "archiveSha256": "cbfd8612a7fb6341192db78e3f56332acceb358253c0da53008cfc27268c275d",
+      "packManifestSha256": "1e86510c0d47c70b52a31e0b108bb58f245cf28c78ea5033b050dab033f6cf8e",
       "minHostVersion": "1.8.5"
     }
   ]
